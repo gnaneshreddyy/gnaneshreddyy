@@ -30,9 +30,9 @@ Detects when an AI image editor has changed a field, such as the total on a rece
 Flags road works for review from real government data (7,868 works, 10,017 inspections), then checks flags against independent quality-inspection records and Sentinel-2 satellite comparisons. LightGBM cost model with calibrated 90% ranges (R² 0.83) and SHAP explanations.
 `Python` `LightGBM` `SHAP` `DuckDB` `NetworkX` `Streamlit`
  
-### 🤝 Collaborative Code Editor Backend
-Realtime shared code rooms with Yjs CRDT sync over Socket.IO, JWT auth, Redis pub/sub for scaling, Prisma + PostgreSQL, version history with restore, Swagger docs and Docker Compose.
-`Yjs` `Socket.IO` `Redis` `Prisma` `Docker`
+### 👥 Cross Desk: a code editor you can type in together
+Several people edit the same file at once in a VS Code-style editor, with live cursors, version history and owner/editor/viewer roles. Edits merge instead of overwriting each other, even when people are connected to different servers: saves combine with what's already in the database, so an edit Redis drops is picked up at the next save. Tested with real server processes, including a forced crash.
+`TypeScript` `Yjs` `Monaco` `Socket.IO` `Node.js` `PostgreSQL` `Redis`
  
 ---
 ## 🧠 What I'm Into
