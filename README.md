@@ -16,6 +16,15 @@ Built and ran it for a 230-participant hackathon (57 teams, 4 rounds): 1,737 acc
 ### 💸 [FinWise](https://fin-wise-self.vercel.app/): personal finance for UPI users
 The AI never does the maths; every figure it shows is traced to the user's data or removed. A deterministic engine computes the numbers, and a tool-calling agent asks it for figures. Includes on-device OCR for payment screenshots, RAG over Indian finance guides, and anomaly detection. On a 21-question eval: 100% grounded vs 67% for the old prompt-stuffing baseline.
 `React` `Vite` `Tailwind` `Vercel Functions` `MongoDB` `Groq` `tesseract.js` `Vitest`
+
+### 🎬 Video Cursor: AI-generated maths and physics lessons
+Turns a typed question into a narrated, animated lesson, then checks it before showing it: facts are proved with computer algebra, and slopes, lengths, areas and angles are measured from the drawing itself. Failed scenes go back to the model for repair, and "I'm lost here" adds an extra scene for that exact moment.
+`Python` `Manim` `SymPy` `Gemini` `llama.cpp` `React`
+
+### 🧾 Document Edit Forensics: spotting AI-edited receipts and forms
+Detects when an AI image editor has changed a field, such as the total on a receipt, then tests what set off the alarm: matched edits made without AI show how much comes from resizing or retyped text alone. Reading pages in full-resolution crops instead of shrinking them raised AUC from 0.65 to 0.92 on an AI editor the model never saw in training. Research in progress.
+`Python` `PyTorch` `ResNet-18` `NumPy` `pandas` `pytest`
+
  
 ### 🛣️ AI Governance Audit Platform: public infrastructure spending
 Flags road works for review from real government data (7,868 works, 10,017 inspections), then checks flags against independent quality-inspection records and Sentinel-2 satellite comparisons. LightGBM cost model with calibrated 90% ranges (R² 0.83) and SHAP explanations.
