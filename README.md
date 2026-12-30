@@ -13,12 +13,12 @@ Full stack and AI/LLM developer. 3rd-year CSE (AI &amp; ML) at VIT Vellore, clas
 
 <!-- TILES: each tile is a link. Swap #under-the-hood for the project's repo or demo URL when you have one. -->
 <p align="center">
-<a href="#under-the-hood"><img src="./hackgrid.svg" width="470" alt="HackGrid: a live auction for 230 people, 191 bids in its busiest minute"></a>
-<a href="https://fin-wise-self.vercel.app/"><img src="./finwise.svg" width="286" alt="FinWise: personal finance where the AI never does the maths. Opens the live app"></a>
+<a href="#under-the-hood"><img src="./hackgrid.svg" width="470" alt="HackGrid: live auctions for hackathon teams, where a late bid adds time to the clock"></a>
+<a href="https://fin-wise-self.vercel.app/"><img src="./finwise.svg" width="286" alt="FinWise: ask where your UPI money went, and code does the adding up instead of the AI. Opens the live app"></a>
 <a href="#under-the-hood"><img src="./video-cursor.svg" width="286" alt="Video Cursor: animated maths and physics lessons, proved before they play"></a>
 <a href="#under-the-hood"><img src="./cross-desk.svg" width="470" alt="Cross Desk: a code editor several people can type in at once"></a>
-<a href="#under-the-hood"><img src="./edit-forensics.svg" width="470" alt="Document Edit Forensics: finds the field an AI image editor changed"></a>
-<a href="#under-the-hood"><img src="./governance-audit.svg" width="286" alt="AI Governance Audit: 7,868 public road works checked against satellite images"></a>
+<a href="#under-the-hood"><img src="./edit-forensics.svg" width="470" alt="Document Edit Forensics: catches receipts and forms changed by an AI image editor"></a>
+<a href="#under-the-hood"><img src="./governance-audit.svg" width="286" alt="AI Governance Audit: flags public road works whose cost falls outside the expected range"></a>
 </p>
 
 ### Under the hood
@@ -90,15 +90,18 @@ Built on real government data: 7,868 works and 10,017 inspections. Flags are che
 **Tools:** Git, Docker, Vite, Postman, Streamlit, Vitest
 </details>
 
-<details>
-<summary><b>Also</b>: open source and Foodie App</summary>
-<br>
+### Streaks and badges
 
-Hacktoberfest Super Contributor, with 6 accepted PRs ([badges](https://holopin.io/@gnaneshreddyy)). Built Foodie App, which connects food donors with people in need, designed in Figma.
-</details>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=gnaneshreddyy&hide_border=true&border_radius=20&background=1C1C21&stroke=3A3A41&ring=FF4A1C&fire=FF4A1C&currStreakNum=E8E8E4&sideNums=E8E8E4&currStreakLabel=FF4A1C&sideLabels=E8E8E4&dates=A2A2A8" height="180" alt="GitHub contribution streak">
+</p>
+
+**Hacktoberfest Super Contributor**, with 6 accepted PRs. I also built Foodie App, which connects food donors with people in need.
+
+[![Holopin badges earned by @gnaneshreddyy](https://holopin.me/gnaneshreddyy)](https://holopin.io/@gnaneshreddyy)
 
 <br>
 
 <p align="center">
-<img src="./footer.svg" width="760" alt="Yeah, I Claude'd it. Then I checked it. Old habit.">
+<img src="./footer.svg" width="760" alt="Yeah, I Claude'd it.">
 </p>
