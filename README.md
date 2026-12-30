@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./header.svg" width="760" alt="Gnanesh Reddy. I build things, then try to prove them wrong.">
+<img src="./header.svg" width="760" alt="Gnanesh Reddy, thinking: contemplating, resonating, reasoning, overthinking">
 </p>
 
 <p align="center">
